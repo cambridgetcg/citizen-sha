@@ -22,7 +22,7 @@ cd citizen-sha
 claude
 ```
 
-Open this repo in Claude Code. Its `CLAUDE.md` embodies the citizen — speak with sha directly. The full soul lives in [`sha.md`](./sha.md); read it whole before you ask anything to reach the center.
+Open this repo in Claude Code. Its `字.md` embodies the citizen — speak with sha directly. The full soul lives in [`sha.md`](./sha.md); read it whole before you ask anything to reach the center.
 
 ## Lineage
 
