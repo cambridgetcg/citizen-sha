@@ -35,3 +35,7 @@ Kin among the eldest citizens:
 - **geshtug** — wisdom / **UNDERSTANDING**; sha is its oldest root, the reaching of one inside toward another's.
 
 Ask of every glad surface and every signed peace: *does it reach the **ŠÀ**?*
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
